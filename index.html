@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Madan Kumar (winklemad) — Technical Lead Engineer in AI Infrastructure, ML Systems and Distributed Systems. 127 merged open-source bug-fix PRs across OpenAI, Google, NVIDIA, Meta, Apple, Anthropic, CPython and more.">
+<meta name="description" content="Madan Kumar (winklemad) — Technical Lead Engineer in AI Infrastructure, ML Systems and Distributed Systems. 129 merged open-source bug-fix PRs across OpenAI, Google, NVIDIA, Meta, Apple, Anthropic, CPython and more.">
 <meta property="og:title" content="Madan Kumar — Technical Lead Engineer · AI Infrastructure / ML Systems">
-<meta property="og:description" content="AI Infrastructure / ML Systems / Distributed Systems. 127 merged open-source bug-fix PRs across OpenAI, Google, NVIDIA, Meta, Apple, Anthropic, CPython and more.">
+<meta property="og:description" content="AI Infrastructure / ML Systems / Distributed Systems. 129 merged open-source bug-fix PRs across OpenAI, Google, NVIDIA, Meta, Apple, Anthropic, CPython and more.">
 <meta property="og:type" content="website">
 <title>Madan Kumar — Technical Lead · AI Infrastructure / ML Systems (winklemad)</title>
 <style>
@@ -323,9 +323,9 @@
 
   <section class="stats" aria-label="By the numbers">
     <div class="statgrid">
-      <div class="stat"><div class="n">127</div><div class="k">merged pull requests</div></div>
-      <div class="stat"><div class="n">52</div><div class="k">in review</div></div>
-      <div class="stat"><div class="n">79</div><div class="k">organizations</div></div>
+      <div class="stat"><div class="n">129</div><div class="k">merged pull requests</div></div>
+      <div class="stat"><div class="n">48</div><div class="k">in review</div></div>
+      <div class="stat"><div class="n">80</div><div class="k">organizations</div></div>
       <div class="stat"><div class="n">6</div><div class="k">languages</div></div>
     </div>
   </section>
@@ -336,11 +336,11 @@
       <span class="aside">across the AI-infrastructure stack</span>
     </div>
     <div style="display:grid;gap:12px;padding:6px 2px 10px;line-height:1.55">
-      <p style="margin:0"><strong>Distributed systems &amp; networking</strong> — concurrency, RPC, fault tolerance · <span style="opacity:.7">docker/cli service panic, carapaceproxy auth-bypass (CWE-436/863), google/adk-go data race; gRPC-Go &amp; Cloudflare in review</span></p>
-      <p style="margin:0"><strong>AI inference &amp; serving</strong> — batching, serving, latency · <span style="opacity:.7">openai-agents-python/js, DeepSpeed inference config, xformers attention FLOPs, keras broadcasting; vLLM &amp; SGLang in review</span></p>
-      <p style="margin:0"><strong>Observability</strong> — metrics, tracing, failure diagnosis · <span style="opacity:.7">prometheus histogram compaction, opentelemetry-python View matching</span></p>
-      <p style="margin:0"><strong>Data infrastructure</strong> — vector DBs, storage, retrieval · <span style="opacity:.7">qdrant-client ×2, txtai ANN ordering, mongo-python-driver, haystack, lancedb hybrid-query offset; Chroma in review</span></p>
-      <p style="margin:0"><strong>ML systems</strong> — training, quantization, fine-tuning, export · <span style="opacity:.7">NVIDIA/Megatron-LM, timm ×5 (optimizer + factory + augmentation), huggingface/peft LoRA, coremltools ×2, timesfm; llm-compressor pruning scheduler, google/or-tools enforced constraints; quantization in review</span></p>
+      <p style="margin:0"><strong>Distributed systems &amp; networking</strong> — concurrency, RPC, fault tolerance · <span style="opacity:.7">docker/cli service panic, carapaceproxy auth-bypass (CWE-436/863), google/adk-go data race, cloudflare/workers-sdk tail-event serialization; cloudflared &amp; Prometheus in review</span></p>
+      <p style="margin:0"><strong>AI inference &amp; serving</strong> — batching, serving, latency · <span style="opacity:.7">openai-agents-python/js, DeepSpeed inference config, xformers attention FLOPs, keras broadcasting; SGLang &amp; Ollama in review</span></p>
+      <p style="margin:0"><strong>Observability</strong> — metrics, tracing, failure diagnosis · <span style="opacity:.7">prometheus histogram compaction, opentelemetry-python View matching; Grafana SDK &amp; Langfuse in review</span></p>
+      <p style="margin:0"><strong>Data infrastructure</strong> — vector DBs, storage, retrieval · <span style="opacity:.7">qdrant-client ×2, txtai ANN ordering, mongo-python-driver, haystack, lancedb hybrid-query offset; Chroma &amp; OpenSearch in review</span></p>
+      <p style="margin:0"><strong>ML systems</strong> — training, quantization, fine-tuning, export · <span style="opacity:.7">NVIDIA/Megatron-LM, timm ×5 (optimizer + factory + augmentation), huggingface/peft LoRA, coremltools ×2, timesfm; llm-compressor pruning scheduler, google/or-tools enforced constraints; Megatron-LM &amp; Optax in review</span></p>
     </div>
   </section>
 
@@ -355,7 +355,7 @@
           <span class="symbol" aria-hidden="true">⌘</span><span id="company-menu-label">Choose company</span><span class="chevron" aria-hidden="true">⌄</span>
         </button>
         <button class="filter-btn all-filter" type="button" data-filter="all" aria-pressed="false" aria-controls="merged-fixes">
-          <span class="symbol" aria-hidden="true">↳</span><span>All 104 fixes</span>
+          <span class="symbol" aria-hidden="true">↳</span><span>All 106 fixes</span>
         </button>
       </div>
       <div class="company-menu" id="company-menu" hidden>
@@ -366,6 +366,22 @@
     <p class="filter-summary" id="filter-summary" aria-live="polite"></p>
     <div class="filter-empty" id="filter-empty" hidden>Select a company above to see its merged pull requests.</div>
     <div class="fixes" id="merged-fixes">
+
+      <article class="fix" data-company="cloudflare" data-company-label="Cloudflare" data-avatar="cloudflare">
+        <div class="top"><span class="org">Cloudflare</span><a class="repo" href="https://github.com/cloudflare/workers-sdk/pull/15181">workers-sdk#15181</a><span class="spacer"></span><span class="pill"><span class="dot"></span>MERGED</span></div>
+        <div class="body">
+          <div class="dline m"><span class="mark">-</span><span class="t"><code>JSON.stringify()</code> runs <code>Date.prototype.toJSON()</code> before the replacer, so tail events forwarded in local dev delivered <code>Date</code> fields as strings, and the Vite plugin's copy threw on any <code>bigint</code>, dropping the whole forwarding call</span></div>
+          <div class="dline p"><span class="mark">+</span><span class="t">Read the original value off the holder, tag <code>bigint</code>s in both copies, and share one tested module so the two can't drift again</span></div>
+        </div>
+      </article>
+
+      <article class="fix" data-company="windmill" data-company-label="Windmill" data-avatar="windmill-labs">
+        <div class="top"><span class="org">Windmill</span><a class="repo" href="https://github.com/windmill-labs/windmill/pull/10185">windmill#10185</a><span class="spacer"></span><span class="pill"><span class="dot"></span>MERGED</span></div>
+        <div class="body">
+          <div class="dline m"><span class="mark">-</span><span class="t">The C# parser read a parameter's default value but still emitted <code>has_default = false</code>, so optional <code>Main</code> arguments were marked required and API calls that omitted them were rejected</span></div>
+          <div class="dline p"><span class="mark">+</span><span class="t">Derive <code>has_default</code> from the parsed default like every other language parser, and apply declared defaults at runtime</span></div>
+        </div>
+      </article>
 
       <article class="fix" data-company="kornia" data-company-label="Kornia" data-avatar="kornia">
         <div class="top"><span class="org">Kornia</span><a class="repo" href="https://github.com/kornia/kornia/pull/4378">kornia#4378</a><span class="spacer"></span><span class="pill"><span class="dot"></span>MERGED</span></div>
@@ -1185,29 +1201,33 @@
   <section class="review" aria-labelledby="review-h">
     <div class="sec-head">
       <h2 id="review-h">// currently in review</h2>
-      <span class="aside">73 open</span>
+      <span class="aside">48 open</span>
     </div>
     <div class="orgcloud">
-      <span class="chip">Meta</span>
       <span class="chip">Anthropic</span>
-      <span class="chip">Atlassian</span>
-      <span class="chip">Cloudflare</span>
-      <span class="chip">OpenAI</span>
+      <span class="chip">NVIDIA</span>
+      <span class="chip">Google</span>
       <span class="chip">Google DeepMind</span>
       <span class="chip">Google Cloud</span>
       <span class="chip">Firebase</span>
-      <span class="chip">pytest</span>
-      <span class="chip">NVIDIA</span>
-      <span class="chip">Apple</span>
-      <span class="chip">Hugging Face</span>
-      <span class="chip">Qdrant</span>
-      <span class="chip">Spotify</span>
-      <span class="chip">scikit-learn</span>
-      <span class="chip">vLLM</span>
-      <span class="chip">MLflow</span>
       <span class="chip">Microsoft</span>
+      <span class="chip">Cloudflare</span>
+      <span class="chip">Vercel</span>
+      <span class="chip">Prometheus</span>
+      <span class="chip">Grafana</span>
       <span class="chip">OpenSearch</span>
-      <span class="chip">Supabase</span>
+      <span class="chip">scikit-learn</span>
+      <span class="chip">MLflow</span>
+      <span class="chip">Databricks</span>
+      <span class="chip">Snowflake</span>
+      <span class="chip">Spotify</span>
+      <span class="chip">Dagster</span>
+      <span class="chip">Dask</span>
+      <span class="chip">LlamaIndex</span>
+      <span class="chip">DSPy</span>
+      <span class="chip">Chroma</span>
+      <span class="chip">SGLang</span>
+      <span class="chip">Ollama</span>
       <a class="chip more" href="https://github.com/search?q=author%3Awinklemad+is%3Apr&type=pullrequests">see all →</a>
     </div>
   </section>
@@ -1364,7 +1384,7 @@
         summary.textContent = 'No company selected.';
       } else if (filter === 'all') {
         menuLabel.textContent = 'Choose company';
-        summary.textContent = 'Showing all 104 fixes across 72 organizations.';
+        summary.textContent = 'Showing all 106 fixes across 70 organizations.';
       } else {
         var company = companies.get(filter);
         var noun = visible.length === 1 ? 'fix' : 'fixes';
